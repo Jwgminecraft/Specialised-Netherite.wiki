@@ -43,4 +43,6 @@ Bronze is currently useless, there's plans for uses in the future though
 ***
 ## Quirks and side effects
 
-You might think these crystals are all great right? But there's one huge downside that means you might want to keep your old tools around.. Tin, crystals and bronze are not mineable with them, you may ask why, Tin and Crystals have properties that makes mining them very slow and not worth it. 
+You might think these crystals are all great right? But there's one huge downside that means you might want to keep your old tools around..
+
+Tin, crystals and bronze are not mineable with them, you may ask why, Tin and Crystals have properties that makes mining them very slow and not worth it when using crystals. 
